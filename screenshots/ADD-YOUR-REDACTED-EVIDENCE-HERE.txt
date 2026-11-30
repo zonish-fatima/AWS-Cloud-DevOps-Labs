@@ -1,0 +1,1 @@
+Add your own redacted AWS console and terminal screenshots here. Never add private keys, credentials, or secrets.
