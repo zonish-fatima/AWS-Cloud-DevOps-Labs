@@ -1,0 +1,13 @@
+[
+  {
+    "IpProtocol": "tcp",
+    "FromPort": 22,
+    "ToPort": 22,
+    "IpRanges": [
+      {
+        "CidrIp": "YOUR_PUBLIC_IP/32",
+        "Description": "SSH from trusted administrator IP only"
+      }
+    ]
+  }
+]

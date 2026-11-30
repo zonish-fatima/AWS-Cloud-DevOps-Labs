@@ -1,0 +1,13 @@
+[
+  {
+    "IpProtocol": "tcp",
+    "FromPort": 80,
+    "ToPort": 80,
+    "IpRanges": [
+      {
+        "CidrIp": "SOURCE_PRIVATE_VPC_OR_SUBNET_CIDR",
+        "Description": "HTTP from approved private source"
+      }
+    ]
+  }
+]

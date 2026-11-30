@@ -1,0 +1,24 @@
+[
+  {
+    "IpProtocol": "tcp",
+    "FromPort": 22,
+    "ToPort": 22,
+    "UserIdGroupPairs": [
+      {
+        "GroupId": "sg-BASTION_SECURITY_GROUP_ID",
+        "Description": "SSH from regional bastion"
+      }
+    ]
+  },
+  {
+    "IpProtocol": "icmp",
+    "FromPort": -1,
+    "ToPort": -1,
+    "IpRanges": [
+      {
+        "CidrIp": "REMOTE_VPC_CIDR",
+        "Description": "ICMP for cross-VPC ping testing"
+      }
+    ]
+  }
+]
